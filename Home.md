@@ -1,6 +1,6 @@
-##  Semana 1: Online - Teoria
+#  Semana 1: Online - Teoria
 
-# Qual é a sua ideia de Computação Visual?
+## Qual é a sua ideia de Computação Visual?
 
 
 Felipe Chuang: Eu acho que vou aprender sobre desenvolvimento de computação gráfica, 3D, o que provavelmente envolve matemática.
