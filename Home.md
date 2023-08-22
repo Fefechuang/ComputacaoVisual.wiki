@@ -1,1 +1,1 @@
-## Aqui está o repositório das tarefas designadas pelo professor André Kishimoto para a matéria de Computação Visual 
+## Aqui está o blog/repositório das tarefas designadas pelo professor André Kishimoto para a matéria de Computação Visual 
