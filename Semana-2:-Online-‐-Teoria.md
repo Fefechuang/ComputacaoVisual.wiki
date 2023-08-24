@@ -10,6 +10,11 @@ A Computação Gráfica é um campo interdisciplinar da ciência da computação
 
 
 Visão Computacional(Guilherme Lobo)
+Quando falamos de Visão Computacional, uma das principais operações realizadas é a de segmentação de imagens, que consiste em agrupar partes de uma imagem que pertencem à mesma classe de objeto, também conhecida como classificação em nível de pixel.
+Um exemplo dessa técnica é utilizada por carros autônomos, onde ele separa a imagem em regiões ou objetos detectados, com o intuito de verificar se são objetos fixos ou se estão se movendo; se estão se movendo e para qual direção estão se deslocando; e identificar se os objetos irão colidir ou não com o veículo.
+![image](https://github.com/Fefechuang/ComputacaoVisual/assets/74374381/8f9e291d-146d-4191-80a6-bc343c81af09)
+
+fonte - https://visaocomputacional.com.br/identificacao-deteccao-reconhecimento-e-segmentacao-de-imagem-e-objetos/  
  
 
 Processamento de Imagens(Kevin Ji)
