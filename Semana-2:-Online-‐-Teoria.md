@@ -20,3 +20,6 @@ fonte - https://visaocomputacional.com.br/identificacao-deteccao-reconhecimento-
 
 Processamento de Imagens(Kevin Ji)
 
+O processamento de imagens é voltada para manipular e aprimorar imagens digitais. Começa com a aquisição de imagens através de câmeras, scanners ou outras fontes e a transformação destas em formato digital. As imagens são compostas por pixels, que podem conter informações de cor ou intensidade. O pré-processamento envolve aprimorar a qualidade da imagem por meio de técnicas como remoção de ruído e correção de distorções. Processamento de Imagens possui alguns principais tópicos como: restauração, realce e compreensão.
+
+fonte - https://edisciplinas.usp.br/pluginfile.php/657744/mod_resource/content/0/Intro2016.pdf
