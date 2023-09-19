@@ -1,4 +1,4 @@
-#  Semana 1: Online - Teoria
+
 
 ## Qual é a sua ideia de Computação Visual?
 
