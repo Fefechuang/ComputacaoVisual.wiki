@@ -30,3 +30,40 @@ Texturas detalhadas são frequentemente evitadas em favor de áreas de cor sóli
 A implementação exata pode variar dependendo do software, motor gráfico ou técnica específica utilizada. Toon shading é altamente flexível e pode ser ajustado para alcançar diferentes estilos visuais, desde algo mais próximo de um desenho animado até estilos mais sutis que apenas simplificam a representação visual.
 
 # Toon/Cel Shading e o Gouraud e Phong Shading
+
+Toon/cel shading, Gouraud shading e Phong shading são técnicas de renderização gráfica que buscam atingir diferentes estilos visuais e níveis de realismo. Aqui estão as semelhanças e diferenças entre eles:
+
+## Semelhanças:
+
+1. Objetivo de Representação Gráfica:
+
+Todos esses métodos são utilizados para representar graficamente objetos tridimensionais em um ambiente 3D.
+
+2. Iluminação:
+
+Toon shading, Gouraud shading e Phong shading envolvem a simulação de iluminação em objetos 3D.
+
+## Diferenças:
+
+1. Estilo Visual:
+
+Toon/Cel Shading: Busca um estilo visual estilizado e simplificado, muitas vezes sem preocupação com detalhes realistas. Foca em cores sólidas, bordas definidas e sombras planas, assemelhando-se a desenhos animados ou quadrinhos.
+Gouraud Shading: Oferece uma representação mais suave das variações de iluminação, resultando em sombras mais suaves e transições de cor nos objetos. Pode parecer mais realista em comparação com toon shading.
+Phong Shading: Similar ao Gouraud shading, mas com um cálculo mais preciso da iluminação nas superfícies, o que resulta em áreas de destaque mais concentradas e sombras mais suaves. Tende a proporcionar uma aparência mais realista do que Gouraud shading.
+
+2. Cálculo de Iluminação:
+
+Toon/Cel Shading: Usa técnicas de sombreamento plano e limita a quantidade de detalhes na iluminação para criar uma estética mais simples.
+Gouraud Shading: Calcula a intensidade de cor em vértices e interpola esses valores ao longo das faces para criar transições de cor suaves.
+Phong Shading: Calcula a iluminação para cada pixel individualmente, permitindo uma representação mais precisa de reflexos e realces.
+
+3. Ênfase nas Bordas:
+
+Toon/Cel Shading: Enfatiza as bordas dos objetos para criar uma aparência de desenho animado ou quadrinho.
+Gouraud e Phong Shading: Não têm ênfase especial nas bordas. A representação é mais suave e realista.
+
+4. Complexidade Computacional:
+
+Toon/Cel Shading: Menos complexo computacionalmente, pois simplifica muitos aspectos da representação visual.
+Gouraud e Phong Shading: Mais complexos, pois envolvem cálculos mais detalhados para simular iluminação realista.
+Em resumo, enquanto o toon/cel shading busca um estilo visual estilizado e simplificado, Gouraud e Phong shading visam uma representação mais realista, com Phong shading sendo mais preciso e, portanto, mais intensivo computacionalmente. A escolha entre essas técnicas depende do estilo desejado e dos recursos disponíveis.
