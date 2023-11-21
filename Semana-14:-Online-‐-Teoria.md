@@ -20,11 +20,11 @@ O toon shading muitas vezes usa uma paleta de cores limitada, com cores sólidas
 
 A iluminação é frequentemente simplificada para destacar apenas áreas específicas. Em vez de simular uma iluminação realista com sombras suaves, o toon shading pode aplicar destaques e sombras de forma mais direta e estilizada.
 
-5.Contornos Exagerados:
+5. Contornos Exagerados:
 
 Os contornos dos objetos são muitas vezes exagerados para enfatizar a aparência de desenho animado. Isso pode ser alcançado usando linhas fortes ao longo das bordas detectadas.
 
-6.Texturas Simples:
+6. Texturas Simples:
 
 Texturas detalhadas são frequentemente evitadas em favor de áreas de cor sólida. Isso contribui para a simplificação geral da aparência.
 A implementação exata pode variar dependendo do software, motor gráfico ou técnica específica utilizada. Toon shading é altamente flexível e pode ser ajustado para alcançar diferentes estilos visuais, desde algo mais próximo de um desenho animado até estilos mais sutis que apenas simplificam a representação visual.
