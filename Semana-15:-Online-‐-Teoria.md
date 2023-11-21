@@ -29,3 +29,7 @@ tex1 * tex2 = (0.0, 0.25, 0.25, 1.0)
 Como você pode ver, os dois resultados são diferentes. Isso ocorre porque a função mul() multiplica as matrizes de cor das duas texturas, resultando em uma nova matriz de cor com componentes de cor diferentes.
 
 Portanto, a diferença entre os dois códigos que você forneceu é que eles usam métodos diferentes de multiplicação das cores das duas texturas. A função mul() produz resultados mais precisos, pois multiplica as matrizes de cor das duas texturas. A multiplicação direta entre as variáveis tex1 e tex2 produz resultados menos precisos, pois multiplica os componentes de cor das duas texturas individualmente.
+
+### Referencias 
+
+Bard
