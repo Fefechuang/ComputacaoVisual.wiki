@@ -4,22 +4,27 @@ Toon shading, também conhecido como cel shading, é uma técnica de renderizaç
 
 Aqui estão alguns passos básicos que geralmente são seguidos na implementação do toon shading:
 
-Detecção de Bordas:
+1. Detecção de Bordas:
 
 Uma etapa crucial no toon shading é a detecção de bordas. Isso envolve identificar as transições entre diferentes regiões de cor nos objetos 3D. Métodos como Sobel ou detecção de contornos podem ser usados para realçar essas bordas.
-Sombreamento Plano:
+
+2. Sombreamento Plano:
 
 Em vez de usar sombras suaves e contínuas, o toon shading aplica sombras planas. As áreas entre as bordas detectadas são preenchidas com cores sólidas, sem transições suaves de sombra.
-Paleta de Cores Limitada:
+
+3. Paleta de Cores Limitada:
 
 O toon shading muitas vezes usa uma paleta de cores limitada, com cores sólidas e sem muitas variações tonais. Isso contribui para a estética cartunesca e simplificada.
-Iluminação Simplificada:
+
+4. Iluminação Simplificada:
 
 A iluminação é frequentemente simplificada para destacar apenas áreas específicas. Em vez de simular uma iluminação realista com sombras suaves, o toon shading pode aplicar destaques e sombras de forma mais direta e estilizada.
-Contornos Exagerados:
+
+5.Contornos Exagerados:
 
 Os contornos dos objetos são muitas vezes exagerados para enfatizar a aparência de desenho animado. Isso pode ser alcançado usando linhas fortes ao longo das bordas detectadas.
-Texturas Simples:
+
+6.Texturas Simples:
 
 Texturas detalhadas são frequentemente evitadas em favor de áreas de cor sólida. Isso contribui para a simplificação geral da aparência.
 A implementação exata pode variar dependendo do software, motor gráfico ou técnica específica utilizada. Toon shading é altamente flexível e pode ser ajustado para alcançar diferentes estilos visuais, desde algo mais próximo de um desenho animado até estilos mais sutis que apenas simplificam a representação visual.
