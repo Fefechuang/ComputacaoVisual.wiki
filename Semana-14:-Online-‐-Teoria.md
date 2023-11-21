@@ -28,3 +28,5 @@ Os contornos dos objetos são muitas vezes exagerados para enfatizar a aparênci
 
 Texturas detalhadas são frequentemente evitadas em favor de áreas de cor sólida. Isso contribui para a simplificação geral da aparência.
 A implementação exata pode variar dependendo do software, motor gráfico ou técnica específica utilizada. Toon shading é altamente flexível e pode ser ajustado para alcançar diferentes estilos visuais, desde algo mais próximo de um desenho animado até estilos mais sutis que apenas simplificam a representação visual.
+
+# semelhanças e diferenças entre o toon/cel shading e o Gouraud e Phong shading
