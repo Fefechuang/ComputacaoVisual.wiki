@@ -8,10 +8,10 @@ A multiplicação direta entre as variáveis tex1 e tex2 resulta em uma multipli
 
 Aqui está um exemplo de como os dois métodos de multiplicação se comportam:
 
-tex1 = (1.0, 0.0, 0.0, 1.0)
-tex2 = (0.0, 1.0, 0.0, 1.0)
+tex1 = (1.0, 0.0, 0.0, 1.0), tex2 = (0.0, 1.0, 0.0, 1.0)
 
 mul(tex1, tex2) = (0.0, 0.0, 0.0, 1.0)
+
 tex1 * tex2 = (0.0, 0.0, 0.0, 1.0)
 
 Como você pode ver, os dois resultados são iguais. Isso ocorre porque as duas texturas têm valores iguais para todos os componentes de cor.
@@ -20,10 +20,10 @@ No entanto, se as texturas tiverem valores diferentes para os componentes de cor
 
 Por exemplo, considere as seguintes texturas:
 
-tex1 = (1.0, 0.5, 0.0, 1.0)
-tex2 = (0.0, 1.0, 0.5, 1.0)
+tex1 = (1.0, 0.5, 0.0, 1.0), tex2 = (0.0, 1.0, 0.5, 1.0)
 
 mul(tex1, tex2) = (0.5, 0.25, 0.25, 1.0)
+
 tex1 * tex2 = (0.0, 0.25, 0.25, 1.0)
 
 Como você pode ver, os dois resultados são diferentes. Isso ocorre porque a função mul() multiplica as matrizes de cor das duas texturas, resultando em uma nova matriz de cor com componentes de cor diferentes.
